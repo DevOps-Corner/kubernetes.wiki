@@ -1,0 +1,1 @@
+Best Practice: Never use both HPA and VPA 
